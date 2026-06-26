@@ -1,0 +1,12 @@
+
+# logs
+backend/logs/
+*.log
+*.log.*
+
+# python cache
+__pycache__/
+*.pyc
+
+# virtual env
+.venv/
